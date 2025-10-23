@@ -1,0 +1,40 @@
+Parham-Jacob-p2/:
+total 104
+-rw-r--r--. 1 myid  1011 Jul 15 14:49 Animation.cpp
+-rw-r--r--. 1 myid   437 Jul  5 22:47 Animation.h
+-rw-r--r--. 1 myid  1110 Jul 15 14:57 Filter.cpp
+-rw-r--r--. 1 myid   712 Jul  5 22:47 Filter.h
+-rw-r--r--. 1 myid  2334 Jul 17 19:47 Frame.cpp
+-rw-r--r--. 1 myid   846 Jul  5 22:47 Frame.h
+drwxr-xr-x. 2 myid  4096 Jul  5 22:47 img
+-rw-r--r--. 1 myid   181 Jul 15 22:49 Makefile
+-rwxr-xr-x. 1 myid 51576 Jul 17 19:55 moving_pictures
+-rw-r--r--. 1 myid  1125 Jul 16 21:49 moving_pictures.cpp
+-rw-r--r--. 1 myid   322 Jul 17 19:46 README
+-rw-r--r--. 1 myid     0 Jul 17 19:59 rec1122645
+-rw-r--r--. 1 myid   425 Jul  5 22:47 Screen.h
+drwxr-xr-x. 2 myid  4096 Jul  5 22:47 tests
+-rw-r--r--. 1 myid   335 Jul  5 22:47 Util.h
+
+Parham-Jacob-p2/img:
+total 44
+-rw-r--r--. 1 myid   383 Jul  5 22:47 go_dawgs.uga
+-rw-r--r--. 1 myid    32 Jul  5 22:47 inv_color.uga
+-rw-r--r--. 1 myid   103 Jul  5 22:47 inv_few_pixels.uga
+-rw-r--r--. 1 myid   102 Jul  5 22:47 inv_many_pixels.uga
+-rw-r--r--. 1 myid   105 Jul  5 22:47 inv_sig.uga
+-rw-r--r--. 1 myid 13220 Jul  5 22:47 tunnel.uga
+-rw-r--r--. 1 myid   153 Jul  5 22:47 uga_flat.uga
+-rw-r--r--. 1 myid   153 Jul  5 22:47 uga.uga
+
+Parham-Jacob-p2/tests:
+total 84
+-rw-r--r--. 1 myid   117 Jul  5 22:47 test_invalid_scanline.txt
+-rw-r--r--. 1 myid  1830 Jul  5 22:47 test_multiple_frames.txt
+-rw-r--r--. 1 myid  1830 Jul  5 22:47 test_noise_25.txt
+-rw-r--r--. 1 myid  1830 Jul  5 22:47 test_noise_5.txt
+-rw-r--r--. 1 myid  1830 Jul  5 22:47 test_noise_95.txt
+-rw-r--r--. 1 myid  1830 Jul  5 22:47 test_scanline_2.txt
+-rw-r--r--. 1 myid 57120 Jul  5 22:47 test_scanline_3.txt
+-rw-r--r--. 1 myid   715 Jul  5 22:47 test_single_frame.txt
+/home/myid/jdp52769/csci1730e/Parham-Jacob-p2/:/home/myid/csci-1730e
